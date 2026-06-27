@@ -14,7 +14,7 @@ desired_caps['deviceName'] = 'Android'
 desired_caps['automationName'] = 'UiAutomator2'
 desired_caps['appPackage'] = 'com.wdiodemoapp'
 desired_caps['appActivity'] = 'com.wdiodemoapp.MainActivity'
-desired_caps['app'] = '/Users/chunyen/Downloads/Android/Android-NativeDemoApp-0.4.0.apk'
+desired_caps['app'] = '/Users/didi/Downloads/Android/Android-NativeDemoApp-0.4.0.apk'
 
 
 capabities_options = UiAutomator2Options().load_capabilities(desired_caps)
