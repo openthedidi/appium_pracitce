@@ -1,0 +1,7 @@
+{
+    "python.testing.pytestArgs": [
+        "cross_platform_pom"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}

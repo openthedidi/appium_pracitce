@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "name": "udemyPractice",
+  "server": {
+    "remote": {},
+    "advanced": {}
+  },
+  "caps": [
+    {
+      "enabled": true,
+      "type": "text",
+      "value": "Uiautomator2",
+      "name": "appium:automationName"
+    },
+    {
+      "enabled": true,
+      "type": "text",
+      "value": "Android",
+      "name": "platformName"
+    },
+    {
+      "enabled": true,
+      "type": "text",
+      "value": "16",
+      "name": "appium:platformVersion"
+    },
+    {
+      "enabled": true,
+      "type": "text",
+      "value": "Android",
+      "name": "appium:deviceName"
+    },
+    {
+      "enabled": true,
+      "type": "text",
+      "value": "/Users/didi/Downloads/Android/Android-NativeDemoApp-0.4.0.apk",
+      "name": "appium:app"
+    },
+    {
+      "enabled": true,
+      "type": "text",
+      "name": "appium:appActivity",
+      "value": "com.wdiodemoapp.MainActivity"
+    }
+  ]
+}
